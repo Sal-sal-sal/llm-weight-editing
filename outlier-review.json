@@ -1,0 +1,47 @@
+{
+  "tokens_0_to_7": [
+    "<s>",
+    "</s>",
+    "<tool_call>",
+    "</tool_call>",
+    "<|im_sep|>",
+    "<|fim_prefix|>",
+    "<|fim_middle|>",
+    "<|fim_suffix|>"
+  ],
+  "large_weight_comparison": [
+    {
+      "tensor": "blk.3.ffn_down.weight",
+      "peak_row_column": [
+        745,
+        1485
+      ],
+      "original_value": -1.962982177734375,
+      "base_value_at_same_coordinate": -1.962982177734375,
+      "original_rms": 0.03217878640680324,
+      "base_rms": 0.03217882356611939
+    },
+    {
+      "tensor": "blk.22.ffn_gate.weight",
+      "peak_row_column": [
+        1249,
+        288
+      ],
+      "original_value": -3.32611083984375,
+      "base_value_at_same_coordinate": -3.32611083984375,
+      "original_rms": 0.03279201200830622,
+      "base_rms": 0.03279137494848941
+    },
+    {
+      "tensor": "blk.22.ffn_up.weight",
+      "peak_row_column": [
+        1292,
+        288
+      ],
+      "original_value": -3.4991455078125,
+      "base_value_at_same_coordinate": -3.4991455078125,
+      "original_rms": 0.035820119631740005,
+      "base_rms": 0.03581966447559288
+    }
+  ]
+}

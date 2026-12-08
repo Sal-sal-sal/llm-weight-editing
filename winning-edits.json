@@ -1,0 +1,517 @@
+{
+  "candidate": "restore-ffn-all",
+  "spec": {
+    "restore": true,
+    "first_layer": 0,
+    "ffn_only": true
+  },
+  "source": "~/.ollama/models/blobs/sha256-b1c3bf2995e96cb792a0031e4e1497a500e9244c68ba17c24a7e6edf1fc59019",
+  "source_sha256": "b1c3bf2995e96cb792a0031e4e1497a500e9244c68ba17c24a7e6edf1fc59019",
+  "output_sha256": "907fe08cd8c9c0ef9dcb3b583a495ace8434e23c3f16b2efc78c0f2866758124",
+  "changes": [
+    {
+      "tensor": "blk.0.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "2195cc36445e9730fa1899ce7d61fece9d74e65f52a915141935e46dbfea7324",
+      "after_sha256": "4bce76a5469ff33a2dec0f7357026096e24cb4f6ea5e0b8054f7640082b10819"
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "628b97d673d48b6e28619904166f83f77250d156f68021113e0a8d0d4f78f800",
+      "after_sha256": "65a012ecbd770195396e9f43b0dd15114c3efb01170b45548620d851691bf3f1"
+    },
+    {
+      "tensor": "blk.0.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "4578c999375b11c448e86556f1a0dfe5b8f311adc54ed17bd75477f9a7d6b1b8",
+      "after_sha256": "53af37bc83ae71120430ff376c36d1341e871ada87a15cedfe67f01ff1c4514c"
+    },
+    {
+      "tensor": "blk.1.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "4ca203005c0852afc0b0e4f760358d6e28ebcb6cd76d60f9967c9741e44007bc",
+      "after_sha256": "d6eb09dd38b8e8db2ecd0e09851fc4015aab28097b7a926f500ef56003e3eeeb"
+    },
+    {
+      "tensor": "blk.1.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "788079b728e24e5cd6318748fadb6c7532874f10f36b300b40231fa18400ae65",
+      "after_sha256": "57c8affa28ff797707219994d1a145d6b94823f356758615103379ab5162e81a"
+    },
+    {
+      "tensor": "blk.1.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "08a7e0b637c868e321d84cc6bc0b73a77143d5292d68a880bb7d2acc4a6cc22f",
+      "after_sha256": "e97c3a31585ea655120855980e7e7d55a4f336be3bfd8daee5b8c55c7f85f9a5"
+    },
+    {
+      "tensor": "blk.2.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "b552461004d56a4490bc25ebcdf0d4b39f54f4ce404237ff3669ecf7c1e3836a",
+      "after_sha256": "1640948ce0644269fd8adf93a63826bc20e1048d1dce1013a92de55991067ace"
+    },
+    {
+      "tensor": "blk.2.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "3b7e18405fb9a02b9c3780e89e58795dc44de246d46c72163c1149e173c5ca73",
+      "after_sha256": "b0f193ebb49f86a71edfc1b9e1ada202d30bb4d77467c7e2f1aa65b8db9af1bf"
+    },
+    {
+      "tensor": "blk.2.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "57cb54c11ccdf18a8dbd58cf8d87a7c7f8f18e7299579d800e3a511faa0c839c",
+      "after_sha256": "b52bcdd823247410da5fe99dab7d43494ac64899e221bf4fe3cf86bbb9b83019"
+    },
+    {
+      "tensor": "blk.3.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "6c6793c5ac44e10de604b7d6dc6ee376b7f61791077c5a8abf23c1747d16c030",
+      "after_sha256": "020f12ce86af0f38850829732af5ba7f6bc34e8fb4d0a0cb96c70dc324a5fcd0"
+    },
+    {
+      "tensor": "blk.3.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "0e6ff79949114efd23779901d72f8a95ec7e76b379a199964994ebea26d48cb5",
+      "after_sha256": "5a0702ce8cfbcefdb7d8985f43c4d6166bf5756ae777188e468efeee499a441d"
+    },
+    {
+      "tensor": "blk.3.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "6a105b10ad3e6a3b37fb3153c3fb95a35576ee50099a4adcb445aba9484d0f11",
+      "after_sha256": "c51f60e5517d1696b97b2d27e4adab3f40ce79f48d21429ce8e0f525e3a2ce41"
+    },
+    {
+      "tensor": "blk.4.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "37ef137e00a5af6c585880391cad0064c3e1fbb25e217d3ab096b9aa53e1e2ec",
+      "after_sha256": "c63cbbdd926c8a63c167ba35cb2cf80aa7c8e9e2ae89b1a843e93afa654aa393"
+    },
+    {
+      "tensor": "blk.4.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "6bb4cb0d22b9725f878d35df581c275d6147435fa6aa1c56e1f45fb548e8a053",
+      "after_sha256": "215bf2d3326b538aac3cca97acde6545ed64e253fa4429a1fc270023dff9db6d"
+    },
+    {
+      "tensor": "blk.4.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "5c3b82a7da71d467f3ca8cbf6d732bfc9c2f276582a2e34c9a96e16d779931b3",
+      "after_sha256": "1434b7e66892a2bef688ca2b994ea0b30f850fa63b46d53493e7aaa5671c0ec9"
+    },
+    {
+      "tensor": "blk.5.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "2014b7d3dca6f8e77c7dca494752f213bd2fbc0355fcba27d739603f35f06d9e",
+      "after_sha256": "14d230c291c7638ee803622387d61fc47366c2d0b11019b84f626605842df438"
+    },
+    {
+      "tensor": "blk.5.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "f6883fc6c6d4023a237ee59cf84ddff3f6125228ac9010325aa8465596af208b",
+      "after_sha256": "249805254bf2282b4c0bfc4a169627bb1520dccd63cfe15577fc71bf54f8a70d"
+    },
+    {
+      "tensor": "blk.5.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "b6c7ace6e456f931fd8cfb3b80ee3743fb7b0d815d6bb37f09a02feeb0ffaae5",
+      "after_sha256": "122732633f00fb5462aa5ae5e6c55ddaa3a4e78d662a766f0967f6d2e124920e"
+    },
+    {
+      "tensor": "blk.6.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "3e6dc222dcc947a56c7a5f0475322c909c4ddbb2b2d66df756c934ac577bd070",
+      "after_sha256": "f51041995c44d9dfd09a947387f45d457d403ed3ce96099f2cdf690aae4796ef"
+    },
+    {
+      "tensor": "blk.6.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "86b054beaafc498b912384f0ada8220e50f9e53f52d7ffa5741174d08f037e18",
+      "after_sha256": "035aa01c143c122e348bef77a51c72a0f95ba20dd03fe3353b04e026d9e254ac"
+    },
+    {
+      "tensor": "blk.6.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "60d719d7527c45a68ffff91b17c8daa7e32250a26fd59118273d1d594276e7c8",
+      "after_sha256": "9d020c799c0e42f312ee2acd82b7f6156721747f1e2746ec78b3c6df3e792a9e"
+    },
+    {
+      "tensor": "blk.7.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "d43387e07924f2dbccd6de3e72b05dfaf013e41607a7d213ebfc5ac6937a78e9",
+      "after_sha256": "1de6684c98e6a6e2d980c08c0fcf041aa50b03ddf03b4a09e2ed0801f5c30e8c"
+    },
+    {
+      "tensor": "blk.7.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "91e73aa3271c3826296bec71cf192dc76214f7131d22013234fc2ee58f20674e",
+      "after_sha256": "f6719c96976fd4c92cdf868c52849868350cb9afd73c47c23e1a86bc22ae10cc"
+    },
+    {
+      "tensor": "blk.7.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "d3215afe13304526d1a3e892101cf1d652ae8cc3ba29bff2c9fdb94b186ce474",
+      "after_sha256": "46c169c2cf0d077ee93eaadb107529bb0b32c2ad437b33ee33668c2b26b7e15e"
+    },
+    {
+      "tensor": "blk.8.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "be1bdedd74a393c7d33d53d3d350a2480d86c670bc7e5d18cdf79c40195e38fd",
+      "after_sha256": "297962d680d642c36ef3029f1a20813664c4f1c48f7a49e21035026806a08339"
+    },
+    {
+      "tensor": "blk.8.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "c62713a6db578c9a29381abddfa1b482a8c78dc31f8c26d78abd0283915121bf",
+      "after_sha256": "f8ad057c5ecaf8963692e25de5a8dbdaf75c835fc4d06a38ba2a4ee027f97a91"
+    },
+    {
+      "tensor": "blk.8.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "db1068b6d3d032551ed493009af4698bb2a21a35dd2289fcce1d84d70fe9c593",
+      "after_sha256": "c13c5621d350c0c4480c8d2df83155f898083625c2e05c01a13d11a59585f8b7"
+    },
+    {
+      "tensor": "blk.9.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "bb87b0122ddcdd909943540ecdbd515e6e630df2ee8de2864277dda2a2dcd0d5",
+      "after_sha256": "10afc045e292a21f6b91e79db1027e4c6955f45a9a02dc796b4d58f5cb1511b1"
+    },
+    {
+      "tensor": "blk.9.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "4ce952c9d6d0c4aae4c7790e390cdec2331a84f60e730db19e2c35f2795fff52",
+      "after_sha256": "5a9019b9768e1476733e8273084f751f4233e052705532a6ecb74bdb30ff7dc0"
+    },
+    {
+      "tensor": "blk.9.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "e75c589afc835f389b5a1fc59f2d0843283e284ea955827d762503bf34a2d680",
+      "after_sha256": "912f0949d45faa7663e1b988668aaebe2bc992528e075544a13638ac3a53be0d"
+    },
+    {
+      "tensor": "blk.10.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "f2b1a66571232e94e6a8dc1af092af05a0b36317bd7c1315c0452fbcf6cd02b7",
+      "after_sha256": "527807d5a9bfc1333159284c9be90a8264e892f0ecac0762aa73bb938f234f94"
+    },
+    {
+      "tensor": "blk.10.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "bd6e072ec762a658718dafa9479df1cfaa29ff0bbf47509f2bf258e2819ce6d5",
+      "after_sha256": "b00ce9ad2f4223ca8dd894ce0a608ff15e26dae61564ec5a6b2ad7df0b2ecd79"
+    },
+    {
+      "tensor": "blk.10.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "ec540a374427e46f98a7394a2248bd320be768c8ef6abdd4a93c73bc3dfa6257",
+      "after_sha256": "6cf9620e8ae56ec332e5d77abe39dc2e5f0531dd8e9e1db038f4caf7c801c49a"
+    },
+    {
+      "tensor": "blk.11.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "ac0bee52d1ad82389527ca370622203bfbc0209b044fe20a6ecf3f97c454f4ae",
+      "after_sha256": "eee01389f77a9736b55c6a9d21e6b24b3f635585a836f5f374ea604712f6d431"
+    },
+    {
+      "tensor": "blk.11.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "4748fb91996dfa18d8c96cd6947afad51ac372e055b5a1e4ed51fd31edbd95bf",
+      "after_sha256": "13f026341893276e93ec9d1b0b49f80e676e1f974849e4ba5c3ad5efbdba11b7"
+    },
+    {
+      "tensor": "blk.11.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "9433c088339a9c58d8b975e24980798b4acde2688b110be3575feb63414efd42",
+      "after_sha256": "865900de8dbdfddf28fe45184a06ee3a4e63e7b1e049cfc9f4fe5b2d935bad00"
+    },
+    {
+      "tensor": "blk.12.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "89affa0e49d5ad3c7591d4a9544ddcb6a4dcf76ca95f7bfae2a0f927410c4c14",
+      "after_sha256": "ac3faedfc2cbb0c5997c8609ddc5af5d5a5cc7c9a096d91c9fd8caa43fc800ec"
+    },
+    {
+      "tensor": "blk.12.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "7cb389a65b4820fff484ebb0354cc009cdfddad08efc536d31e1fa3186099e36",
+      "after_sha256": "c4ee13c0a86d754b2cdc38121c91fda8a66fc87a7bb1666ec19a521a68ff35be"
+    },
+    {
+      "tensor": "blk.12.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "5de507412cc17a98a31d332633d4417f704da70f28058c746e705732c5a4be79",
+      "after_sha256": "129e35ca9d87c496bd7af9f2e5e7ecbea547192fea2edf80a4785fdb9e4e06ea"
+    },
+    {
+      "tensor": "blk.13.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "3719421f3d37daa3d39c9cdbb8d52af3efabcc2f65dea23d8c7e3d1dd6056882",
+      "after_sha256": "91a278815b0e7a87ff63295643e2e76733de4d2838dd15bcaced417aa04a5a8e"
+    },
+    {
+      "tensor": "blk.13.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "57f47890758ed877f0b93a19a81fd048237f26dff02f0ffede16cad49212eb4c",
+      "after_sha256": "c23de716e5ce504a0eae94d615fd54168f54f78bed81ac56f56fb22d8e6b0343"
+    },
+    {
+      "tensor": "blk.13.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "93df3e04efaefea2461c3b6ca7af232b4840eeb9bb3a94ee34e9fa7634988cf8",
+      "after_sha256": "65df1afa5dc9bdf943e1b621e7c29bd219c18940bf46a941b5e3011529f41bc2"
+    },
+    {
+      "tensor": "blk.14.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "1afc6f710df8fa687fe8474b18d6b81e9649be1d8b79a2bfaf62626a48a0565d",
+      "after_sha256": "50f37f36588b7e17f8d3ff6f4276185f7d3677281269b293cd0f20a72562d725"
+    },
+    {
+      "tensor": "blk.14.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "e7038b528735afb35e73bcb9eebcd2671655b170940df8927935ee688a746fa1",
+      "after_sha256": "d25dea827ebeae0037d9f343bd8ea202cb73b663963648aa5220f0c3d463f229"
+    },
+    {
+      "tensor": "blk.14.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "73a39d76012d1aee9bb9371ac29a333ecd3cb032fd51ed6d983f60feabb5a1f2",
+      "after_sha256": "6b1ea3056d1f1892f58238b9d411ac98ca2851dd01a64023c230c1ef15be8c84"
+    },
+    {
+      "tensor": "blk.15.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "daf9a91fa111eec7177b8ed0030a7cb8e40896227f594f4317c198b3839010dc",
+      "after_sha256": "0c08bfffee18efe208b015e9b95daf37abc0fda0acf1a43818762dc34b63104c"
+    },
+    {
+      "tensor": "blk.15.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "814726245b9afd3d911673059976adf587e7bbd40fd4409337506d19bf2bcae3",
+      "after_sha256": "8751379c6e7ee96607375cfeb3c30ebd26c353e1b94d8ddb9c1dfb891bd97400"
+    },
+    {
+      "tensor": "blk.15.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "9e9a760de8d0441ee2cffc2a9898136ee5d5e547f14640fb64f3e9531caf4ae5",
+      "after_sha256": "48100f7de3c0fbc60599314a607adbd237daeccf4555a8eac1c226de64f9770f"
+    },
+    {
+      "tensor": "blk.16.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "81f2c7210a7e4f5bee0bfb169c09702d9d727b42417833792c33c868dd3d6343",
+      "after_sha256": "2db33e9157da1fa061d8fff03f85c281482c2826de0a06ea35dc3f2ae25e18c5"
+    },
+    {
+      "tensor": "blk.16.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "71cc600c554b03fdae1ca5b0db16c4c04706c359bb2e80eda4f625ffb93bb9b0",
+      "after_sha256": "a3202ab3631afc2872337dbdb9fc01e554cba9d444508cd4969072ffc1e6b7ce"
+    },
+    {
+      "tensor": "blk.16.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "69d17e3200045adffb0c970225a4eb78e5c144288a040f561d6d682ce3b861ea",
+      "after_sha256": "89877790b278dfa5b1d17c89d65094aa9239c656b3f831d318f4d7434980b133"
+    },
+    {
+      "tensor": "blk.17.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "a8bea02a508c0dc4b87260b1d92eb8457d8d51cc38f113199ef53c1522c2f812",
+      "after_sha256": "6fec25f00b8235813e7dcfeaf3afa4066eec3238e9d399e2c3040ebc77b14980"
+    },
+    {
+      "tensor": "blk.17.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "6a24da64d456127c7c489ae8bdb26f1aedf923b337c9b0a310f804d523d097ff",
+      "after_sha256": "e186704f161733daad420c1d4a0b9e97a9df871514557d70fe275db3810be0a2"
+    },
+    {
+      "tensor": "blk.17.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "b7d8c9773e84393bd06505a988c04446ea6a9b9dadcb1cc03cb8bc55b88639e3",
+      "after_sha256": "8e8bd6d37a06233e56f04acbf2db6ffdd7845a8ae0b3cdcaa8c04880982a2a5c"
+    },
+    {
+      "tensor": "blk.18.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "2d2f3805da010568c3ceb63100dfe35e3844c11e638a11a0a2bf4ebacac56c7c",
+      "after_sha256": "3b2e7c9199f4b9dc9341122112a9d39e325c47767e5985bf34afca61b914c24a"
+    },
+    {
+      "tensor": "blk.18.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "9899aced4375bb5b24a4a510a24e5fd0cb86f614083dcab23a2eb761f945918a",
+      "after_sha256": "b6e63fa7b8259172bfd623edfa7a4cec5ba3c2e39a97c7bb86601335cad44e14"
+    },
+    {
+      "tensor": "blk.18.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "a9bed8f055d6d5b6dd0dca913ba48d721983b4883655256b7efb997aef19965b",
+      "after_sha256": "cdb68817cabbad46425608e60359432c17603bef81e0037ae0a89e2cbf64f298"
+    },
+    {
+      "tensor": "blk.19.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "84a900abd2dad61559fe35c90a860ca3134094e50d6fc25b4c307a6a77fbf854",
+      "after_sha256": "a66c97fca74ab3a8049cd5bfa683fc9a7cfc117d545b93aa5b33d935d35c3669"
+    },
+    {
+      "tensor": "blk.19.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "8ec3fc18267edbf8d4279d177d31172a86fcaf429964f1df32ac83525c65d83a",
+      "after_sha256": "bd6a54ed47901e7b8742e2b82a55fcd8958b59439af597bcd2c6095a654c239d"
+    },
+    {
+      "tensor": "blk.19.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "7b5298ad67e445b1130aa4bc46ea0306123775cb607532c24094ecc8eaeb7b5b",
+      "after_sha256": "8cd5e7c5bb0bc501d307b16a52a1db684a21c8f0874de375c2528012a6ec7da9"
+    },
+    {
+      "tensor": "blk.20.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "093026a8c761faaabf69b993b43254e9d0dc94b011e1b3fc3fd289cdd3dfd0d7",
+      "after_sha256": "32734938cc5a2bac355bbd38296fb06a263015bc4a496eed21b9f125d5d811a3"
+    },
+    {
+      "tensor": "blk.20.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "04d9d4218d371ed5edd6848726f5294a606e8b412778d12deeaa1f4a40116ffc",
+      "after_sha256": "ae8d94e2fb0fece27e13fb76bcf8c1662fe88ca0cea698110cca3553b3af698b"
+    },
+    {
+      "tensor": "blk.20.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "a73069ce98311667a522953dec114eef8d108232b61cd767625eadc09cbafda2",
+      "after_sha256": "698a7de68ffd437ec4850df0719d84f59d0a9ae8a187b144587e7579a60fb3c3"
+    },
+    {
+      "tensor": "blk.21.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "4c2848e1968b220fdb65b0fe0ced3e638b48d9ebfed06feb613f693e5259131f",
+      "after_sha256": "c34510eb7a6a499c1c3f59c35b0155f0bd2b9dfc2e03ab13c61dc2f9e3dc5d6e"
+    },
+    {
+      "tensor": "blk.21.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "164b570701c7984b52620ee797e5a3505775057f373412dee98fdf5e8dd42ed3",
+      "after_sha256": "2ccda763774a0a62155f13b9040730916e69a717a0014344c1f87caae58b95e3"
+    },
+    {
+      "tensor": "blk.21.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "126418389f343f442942572ef4b0a73c257629b2bd773891bd94c340aa149a29",
+      "after_sha256": "30003d61876654ecfe469bb6f2c4165aec16ddc6f9c0c49b6ae53fbb7e31d4b3"
+    },
+    {
+      "tensor": "blk.22.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "f836e556d3719e1a994cf9b9cbb7b7d69fd0b10890c29f8cd254ccabc6655b3e",
+      "after_sha256": "53a92c1520580099cf2370df7971a6724c5878a1b40e3d96bcb3ffcc9ba8ccf4"
+    },
+    {
+      "tensor": "blk.22.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "9345c3bd25d1783c34159bd0bc4b53adcfb4ed81cf99c76c83cfcebf9721f017",
+      "after_sha256": "00dc8258fb6537d462979c4fc886282d2434e6a44a59635be57842d6477402ad"
+    },
+    {
+      "tensor": "blk.22.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "958c3cb495fb9d7c031a822d0f15085a22a758ea4c7d59c9d6be81e8f642dd20",
+      "after_sha256": "af9ccb0b8ce8784436c5efc6d55162e79900ed9950c1402cccc560f96e6c25b4"
+    },
+    {
+      "tensor": "blk.23.ffn_down.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 5806080,
+      "before_sha256": "ac0a5b9b0b77bd5c35a18c33f5823be02cd0ff9e7405d79bb6784bd34171e591",
+      "after_sha256": "5ed82f992e73848e45dacaca0935f71cc929c34dcf11d68accad13b146e4e5d3"
+    },
+    {
+      "tensor": "blk.23.ffn_gate.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "3df7596f4be5ac52cbc37dc271e23691b55c82bbfbf59bba917ef45aa896aa9e",
+      "after_sha256": "86477693b4b34f8546fcfc04100b376340c20f0830322d7550002aceb6a30ed6"
+    },
+    {
+      "tensor": "blk.23.ffn_up.weight",
+      "operation": "restore-from-base",
+      "stored_bytes": 3981312,
+      "before_sha256": "6a3b33b63d40b63123207bfb8dcb2da9e321bf98940153622a3be41687e34532",
+      "after_sha256": "3f914887032b987d56aa77b2fe2ee581182b43a44fedf7046f35e0c245dab8c0"
+    }
+  ]
+}
